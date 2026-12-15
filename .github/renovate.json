@@ -4,6 +4,8 @@
     "config:recommended",
     ":semanticCommitsDisabled"
   ],
+  "automerge": true,
+  "platformAutomerge": true,
   "labels": [
     "dependencies"
   ],
